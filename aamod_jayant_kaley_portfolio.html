@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aamod Jayant Kaley | Embedded Systems & Industrial IoT Engineer</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eef7ff',
+              100: '#d9ecff',
+              500: '#0284c7',
+              600: '#0369a1',
+              700: '#0f3b5c',
+              900: '#0b2236',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gradient-to-br from-sky-50 via-white to-amber-50 text-slate-800 font-sans antialiased selection:bg-sky-200 selection:text-sky-900">
+
+  <!-- Navigation -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-white/85 backdrop-blur-md border-b border-sky-100 shadow-sm">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#hero" class="text-lg font-bold tracking-tight text-slate-900 flex items-center gap-2">
+        <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-sky-500 to-indigo-600 text-white flex items-center justify-center text-sm font-extrabold shadow-sm">AK</span>
+        <span class="hidden sm:inline">Aamod Kaley</span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <div class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-600">
+        <a href="#about" class="hover:text-sky-600 transition">About</a>
+        <a href="#skills" class="hover:text-sky-600 transition">Skills</a>
+        <a href="#projects" class="hover:text-sky-600 transition">Projects</a>
+        <a href="#experience" class="hover:text-sky-600 transition">Experience</a>
+        <a href="#achievements" class="hover:text-sky-600 transition">Achievements</a>
+        <a href="#contact" class="px-4 py-2 rounded-lg bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-600 hover:to-blue-700 text-white shadow-md shadow-sky-200 transition">Contact</a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="menuBtn" aria-label="Toggle menu" class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-sky-50">
+        <i class="fa-solid fa-bars text-xl"></i>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-sky-100 px-4 py-4 space-y-3 text-sm font-semibold shadow-lg">
+      <a href="#about" class="block text-slate-700 hover:text-sky-600">About</a>
+      <a href="#skills" class="block text-slate-700 hover:text-sky-600">Skills</a>
+      <a href="#projects" class="block text-slate-700 hover:text-sky-600">Projects</a>
+      <a href="#experience" class="block text-slate-700 hover:text-sky-600">Experience</a>
+      <a href="#achievements" class="block text-slate-700 hover:text-sky-600">Achievements</a>
+      <a href="#contact" class="block w-fit px-4 py-2 rounded-lg bg-sky-600 text-white">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="pt-28 pb-16 sm:pt-36 sm:pb-24 px-4 sm:px-6 relative overflow-hidden">
+    <div class="absolute -top-24 -left-24 w-96 h-96 bg-sky-300/35 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute top-32 -right-24 w-96 h-96 bg-amber-300/35 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 left-1/3 w-80 h-80 bg-emerald-200/30 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative">
+      <!-- Intro Copy -->
+      <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-sky-200 shadow-sm text-xs font-semibold text-sky-700">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          Nagpur, Maharashtra • Open to Embedded &amp; IoT Roles
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-tight">
+          Aamod Jayant <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-500 via-blue-600 to-indigo-600">Kaley</span>
+        </h1>
+
+        <p class="text-lg sm:text-xl text-slate-700 font-semibold">
+          Embedded Systems &amp; Industrial IoT Engineer | Embedded Linux, Firmware &amp; Edge AI Hardware Integration
+        </p>
+
+        <p class="text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+          Hands-on engineer building reliable hardware-software systems across Debian-based SBCs (Radxa, Raspberry Pi), microcontrollers (ESP32, ESP8266, Arduino), real-time sensor control, and board-level EMI &amp; power-rail debugging.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-2">
+          <a href="#projects" class="px-6 py-3 rounded-xl bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-600 hover:to-blue-700 text-white font-semibold shadow-lg shadow-sky-200 transition flex items-center gap-2">
+            <i class="fa-solid fa-microchip"></i> View Projects
+          </a>
+          <a href="#contact" class="px-6 py-3 rounded-xl bg-white hover:bg-sky-50 text-slate-800 font-semibold border border-slate-200 shadow-sm transition flex items-center gap-2">
+            <i class="fa-solid fa-envelope text-sky-600"></i> Get in Touch
+          </a>
+          <a href="https://github.com/kaleyaamod-tech" target="_blank" rel="noopener" class="p-3 rounded-xl bg-white hover:bg-slate-100 border border-slate-200 text-slate-700 hover:text-slate-900 shadow-sm transition" aria-label="GitHub">
+            <i class="fa-brands fa-github text-xl"></i>
+          </a>
+          <a href="https://linkedin.com/in/aamod-kaley-209532326" target="_blank" rel="noopener" class="p-3 rounded-xl bg-white hover:bg-sky-50 border border-slate-200 text-sky-600 hover:text-sky-700 shadow-sm transition" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin text-xl"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Profile Picture -->
+      <div class="lg:col-span-5 flex justify-center">
+        <div class="relative">
+          <div class="absolute inset-0 bg-gradient-to-tr from-sky-400 via-emerald-400 to-amber-400 rounded-3xl blur-xl opacity-45 transform rotate-3"></div>
+          <div class="relative w-64 h-64 sm:w-80 sm:h-80 rounded-3xl overflow-hidden border-4 border-white shadow-2xl bg-sky-100">
+            <!-- Profile picture: replace the src URL with your direct public link or "25344.jpg" when hosting -->
+            <img
+              src="https://placehold.co/600x600/0284c7/ffffff?text=Aamod+Jayant+Kaley"
+              alt="Aamod Jayant Kaley"
+              class="w-full h-full object-cover object-top"
+              onerror="this.onerror=null; this.src='https://placehold.co/400x400/0284c7/ffffff?text=Aamod+Kaley';"
+            />
+          </div>
+          <!-- Floating badge -->
+          <div class="absolute -bottom-4 -left-4 bg-white/95 backdrop-blur border border-sky-200 rounded-2xl px-4 py-2.5 shadow-xl flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center">
+              <i class="fa-solid fa-music"></i>
+            </div>
+            <div>
+              <p class="text-xs font-bold text-slate-900">Upantya Visharad</p>
+              <p class="text-[11px] font-medium text-sky-600">Visharad • Apr 2027</p>
+            </div>
+          </div>
+          <div class="absolute -top-4 -right-4 bg-white/95 backdrop-blur border border-emerald-200 rounded-2xl px-4 py-2.5 shadow-xl flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center">
+              <i class="fa-solid fa-award"></i>
+            </div>
+            <div>
+              <p class="text-xs font-bold text-slate-900">NCC 'B' Certified</p>
+              <p class="text-[11px] font-medium text-emerald-600">NCC 'C' • Feb 2027</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-16 px-4 sm:px-6 bg-white/70 border-t border-sky-100">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+        <div class="md:col-span-4">
+          <h2 class="text-xs font-bold uppercase tracking-widest text-sky-600 mb-2">About Me</h2>
+          <h3 class="text-2xl sm:text-3xl font-bold text-slate-900">Hardware, Linux &amp; Real-World Discipline</h3>
+        </div>
+        <div class="md:col-span-8 space-y-4 text-slate-600 leading-relaxed">
+          <p>
+            I am an Electronics &amp; Telecommunications Diploma graduate (2022) currently pursuing a <strong class="text-slate-900">B.Tech in Industrial IoT</strong> at St. Vincent Pallotti College of Engineering &amp; Technology, Nagpur. My focus sits right at the intersection of <strong class="text-slate-900">Embedded Linux, microcontroller firmware, sensor-based control systems, and edge AI hardware integration</strong>.
+          </p>
+          <p>
+            Beyond engineering, I bring the discipline of an <strong class="text-slate-900">NCC Air Wing Senior Division Cadet</strong> (NCC 'B' certified, completing <strong class="text-emerald-600">NCC 'C' Certificate in February</strong>) and the dedication of a classical vocalist who has completed <strong class="text-slate-900">Upantya Visharad</strong> and is completing <strong class="text-sky-600">Visharad in April</strong>.
+          </p>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4">
+            <div class="p-4 rounded-2xl bg-sky-50 border border-sky-200 shadow-sm">
+              <p class="text-2xl font-extrabold text-sky-600">4+</p>
+              <p class="text-xs font-medium text-slate-600 mt-1">Embedded &amp; IoT Builds</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 shadow-sm">
+              <p class="text-2xl font-extrabold text-emerald-600">NCC 'C'</p>
+              <p class="text-xs font-medium text-slate-600 mt-1">Completing Feb</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-indigo-50 border border-indigo-200 shadow-sm">
+              <p class="text-2xl font-extrabold text-indigo-600">Visharad</p>
+              <p class="text-xs font-medium text-slate-600 mt-1">Completing Apr</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200 shadow-sm">
+              <p class="text-2xl font-extrabold text-amber-600">President</p>
+              <p class="text-xs font-medium text-slate-600 mt-1">Fusion IIoT Forum</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-16 px-4 sm:px-6 bg-gradient-to-b from-sky-50/70 to-indigo-50/40 border-t border-sky-100">
+    <div class="max-w-6xl mx-auto">
+      <div class="mb-10">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-indigo-600 mb-2">Technical Stack</h2>
+        <h3 class="text-2xl sm:text-3xl font-bold text-slate-900">Skills &amp; Technologies</h3>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div class="p-6 rounded-2xl bg-white border border-sky-200 shadow-sm hover:shadow-md hover:border-sky-400 transition">
+          <div class="w-11 h-11 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center mb-4">
+            <i class="fa-brands fa-linux text-xl"></i>
+          </div>
+          <h4 class="text-lg font-bold text-slate-900 mb-2">Embedded Linux &amp; Hardware I/O</h4>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            ALSA Audio Routing &amp; Gain Tuning (<code class="text-sky-700 bg-sky-50 px-1 rounded">arecord</code>, <code class="text-sky-700 bg-sky-50 px-1 rounded">aplay</code>, <code class="text-sky-700 bg-sky-50 px-1 rounded">amixer</code>), <code class="text-sky-700 bg-sky-50 px-1 rounded">systemd</code> Services, <code class="text-sky-700 bg-sky-50 px-1 rounded">nmcli</code>, GPIO Interrupts, Serial UART, USB Bus &amp; EMI Isolation.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="p-6 rounded-2xl bg-white border border-emerald-200 shadow-sm hover:shadow-md hover:border-emerald-400 transition">
+          <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center mb-4">
+            <i class="fa-solid fa-microchip text-xl"></i>
+          </div>
+          <h4 class="text-lg font-bold text-slate-900 mb-2">SBCs &amp; Microcontrollers</h4>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Radxa Cubie A7A (Allwinner A733, Debian Linux), Raspberry Pi, ESP32, ESP8266, Arduino (Uno / Nano).
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="p-6 rounded-2xl bg-white border border-indigo-200 shadow-sm hover:shadow-md hover:border-indigo-400 transition">
+          <div class="w-11 h-11 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center mb-4">
+            <i class="fa-solid fa-network-wired text-xl"></i>
+          </div>
+          <h4 class="text-lg font-bold text-slate-900 mb-2">Protocols &amp; IoT</h4>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            UART, SPI, I2C, WebSockets, MQTT, Wi-Fi, BLE, REST APIs, Blynk, AWS IoT (basic), Azure IoT (basic).
+          </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="p-6 rounded-2xl bg-white border border-amber-200 shadow-sm hover:shadow-md hover:border-amber-400 transition">
+          <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center mb-4">
+            <i class="fa-solid fa-bolt text-xl"></i>
+          </div>
+          <h4 class="text-lg font-bold text-slate-900 mb-2">Electronics, Sensors &amp; Control</h4>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            PAM8403 Class-D Audio Amplification, Ultrasonic, IR, LDR, MQ-2, pH, Turbidity, Flow &amp; Load Cell Sensors, Control Systems, GRBL, A4988 Drivers, Analog/Digital Circuits.
+          </p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="p-6 rounded-2xl bg-white border border-rose-200 shadow-sm hover:shadow-md hover:border-rose-400 transition md:col-span-2 lg:col-span-2">
+          <div class="w-11 h-11 rounded-xl bg-rose-100 text-rose-600 flex items-center justify-center mb-4">
+            <i class="fa-solid fa-code text-xl"></i>
+          </div>
+          <h4 class="text-lg font-bold text-slate-900 mb-2">Programming &amp; Edge AI</h4>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Embedded C, C++, Python (AsyncIO, WebSockets, FastAPI, Flask, Django, Pandas, NumPy), OpenCV, Piper TTS, Faster-Whisper, Ollama (Qwen 2.5), Java, Data Structures &amp; Algorithms (DSA), Web Development.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-16 px-4 sm:px-6 bg-white border-t border-sky-100">
+    <div class="max-w-6xl mx-auto">
+      <div class="mb-10">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-sky-600 mb-2">Featured Work</h2>
+        <h3 class="text-2xl sm:text-3xl font-bold text-slate-900">Embedded &amp; Hardware Projects</h3>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- SAARTHI -->
+        <article class="lg:col-span-2 p-6 sm:p-8 rounded-3xl bg-gradient-to-br from-sky-50 via-white to-indigo-50 border-2 border-sky-200 shadow-md hover:border-sky-400 transition">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span class="px-3 py-1 rounded-full bg-sky-600 text-white text-xs font-semibold shadow-sm">Flagship Project • 2025–2026</span>
+            <span class="text-xs font-semibold text-sky-700">Embedded Linux • Edge AI • Hardware</span>
+          </div>
+          <h4 class="text-2xl font-bold text-slate-900 mb-3">SAARTHI – Headless Multimodal AI Companion</h4>
+          <ul class="space-y-2.5 text-sm text-slate-700 leading-relaxed list-disc list-inside">
+            <li>Architected a standalone embedded system on a <strong class="text-slate-900">Radxa Cubie A7A SBC</strong> integrating dual USB audio interfaces, a USB webcam, a <strong class="text-slate-900">PAM8403 stereo amplifier</strong>, a <strong class="text-slate-900">GPIO hardware toggle button (systemd)</strong>, and an <strong class="text-slate-900">ESP32 UART-driven animated eye display</strong>.</li>
+            <li>Resolved hardware-level <strong class="text-slate-900">USB hub EMI resets</strong>, <strong class="text-slate-900">5V power-rail coupling</strong>, and <strong class="text-slate-900">Wi-Fi power-save drops (nmcli)</strong> for reliable, continuous standalone operation.</li>
+            <li>Engineered full-duplex real-time audio/video streaming over Python AsyncIO &amp; WebSockets with RMS-based voice activity detection, sustained-frame barge-in thresholds, and <strong class="text-slate-900">ALSA mixer calibration</strong> to eliminate speaker-to-mic acoustic echo; co-authored an academic research manuscript on the hybrid edge-cloud architecture.</li>
+          </ul>
+          <div class="flex flex-wrap gap-2 mt-5">
+            <span class="px-3 py-1 rounded-lg bg-white border border-sky-200 text-xs font-medium text-sky-800 shadow-sm">Radxa Cubie A7A</span>
+            <span class="px-3 py-1 rounded-lg bg-white border border-sky-200 text-xs font-medium text-sky-800 shadow-sm">ESP32</span>
+            <span class="px-3 py-1 rounded-lg bg-white border border-sky-200 text-xs font-medium text-sky-800 shadow-sm">ALSA</span>
+            <span class="px-3 py-1 rounded-lg bg-white border border-sky-200 text-xs font-medium text-sky-800 shadow-sm">systemd</span>
+            <span class="px-3 py-1 rounded-lg bg-white border border-sky-200 text-xs font-medium text-sky-800 shadow-sm">AsyncIO / WebSockets</span>
+            <span class="px-3 py-1 rounded-lg bg-white border border-sky-200 text-xs font-medium text-sky-800 shadow-sm">PAM8403</span>
+          </div>
+        </article>
+
+        <!-- FERTIGUARD -->
+        <article class="p-6 rounded-2xl bg-emerald-50/60 border border-emerald-200 shadow-sm hover:shadow-md transition">
+          <div class="flex items-center justify-between mb-2">
+            <span class="px-2.5 py-1 rounded-full bg-emerald-600 text-white text-xs font-semibold">Embedded Control</span>
+            <i class="fa-solid fa-seedling text-emerald-600 text-lg"></i>
+          </div>
+          <h4 class="text-xl font-bold text-slate-900 mb-2">FERTIGUARD – Smart Fertigation System</h4>
+          <p class="text-sm text-slate-700 leading-relaxed mb-3">
+            Developed a multi-sensor embedded system (<strong>pH, turbidity, flow</strong>) to automate fertilizer dosing in real time. Implemented threshold-based control logic for automated flushing and acid-wash cycles using relays and actuators.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-md bg-white border border-emerald-200 text-xs font-medium text-emerald-800">pH &amp; Turbidity</span>
+            <span class="px-2.5 py-1 rounded-md bg-white border border-emerald-200 text-xs font-medium text-emerald-800">Flow Sensor</span>
+            <span class="px-2.5 py-1 rounded-md bg-white border border-emerald-200 text-xs font-medium text-emerald-800">Relay Control</span>
+          </div>
+        </article>
+
+        <!-- Adaptive Traffic -->
+        <article class="p-6 rounded-2xl bg-amber-50/70 border border-amber-200 shadow-sm hover:shadow-md transition">
+          <div class="flex items-center justify-between mb-2">
+            <span class="px-2.5 py-1 rounded-full bg-amber-500 text-white text-xs font-semibold">Real-Time Control</span>
+            <i class="fa-solid fa-traffic-light text-amber-600 text-lg"></i>
+          </div>
+          <h4 class="text-xl font-bold text-slate-900 mb-2">Adaptive Traffic Signal System</h4>
+          <p class="text-sm text-slate-700 leading-relaxed mb-3">
+            Designed a real-time traffic controller using <strong>IR sensor arrays</strong> for traffic-density-based signal timing and implemented emergency vehicle priority override using acoustic detection logic.
+          </p>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-md bg-white border border-amber-200 text-xs font-medium text-amber-800">IR Arrays</span>
+            <span class="px-2.5 py-1 rounded-md bg-white border border-amber-200 text-xs font-medium text-amber-800">Acoustic Override</span>
+            <span class="px-2.5 py-1 rounded-md bg-white border border-amber-200 text-xs font-medium text-amber-800">Timing Logic</span>
+          </div>
+        </article>
+
+        <!-- LPG & CNC -->
+        <article class="lg:col-span-2 p-6 rounded-2xl bg-indigo-50/60 border border-indigo-200 shadow-sm hover:shadow-md transition">
+          <div class="flex items-center justify-between mb-2">
+            <span class="px-2.5 py-1 rounded-full bg-indigo-600 text-white text-xs font-semibold">IoT &amp; Mechatronics</span>
+            <i class="fa-solid fa-gears text-indigo-600 text-lg"></i>
+          </div>
+          <h4 class="text-xl font-bold text-slate-900 mb-2">LPG Gas Leakage Detection System &amp; DIY 2-Axis CNC Machine</h4>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            Built an <strong>ESP8266 and MQ-2</strong> gas safety monitor with real-time Wi-Fi alerts via Blynk; assembled and calibrated a 2-axis <strong>Arduino CNC plotter</strong> running <strong>GRBL firmware</strong>, <strong>A4988 stepper drivers</strong>, and G-code coordinate mapping.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Education -->
+  <section id="experience" class="py-16 px-4 sm:px-6 bg-gradient-to-b from-amber-50/50 to-sky-50/50 border-t border-sky-100">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12">
+      <!-- Experience -->
+      <div>
+        <h2 class="text-xs font-bold uppercase tracking-widest text-sky-600 mb-2">Experience</h2>
+        <h3 class="text-2xl font-bold text-slate-900 mb-6">Training, Internships &amp; Leadership</h3>
+
+        <div class="space-y-6 border-l-2 border-sky-200 pl-6">
+          <div class="relative">
+            <span class="w-3.5 h-3.5 rounded-full bg-sky-500 absolute -left-[32px] top-1.5 ring-4 ring-white shadow-sm"></span>
+            <p class="text-xs font-bold text-sky-600">Sept 2026 – 7th Sem</p>
+            <h4 class="text-lg font-bold text-slate-900">President – Fusion IIoT Forum</h4>
+            <p class="text-xs font-medium text-slate-500 mb-2">St. Vincent Pallotti College of Engineering &amp; Technology, Nagpur</p>
+            <p class="text-sm text-slate-700">Led the departmental student technical forum from launch through the 7th semester, organizing peer learning initiatives and college-level workshops on Java, Web Development, and DSA (Oct–Nov 2026).</p>
+          </div>
+
+          <div class="relative">
+            <span class="w-3.5 h-3.5 rounded-full bg-emerald-500 absolute -left-[32px] top-1.5 ring-4 ring-white shadow-sm"></span>
+            <p class="text-xs font-bold text-emerald-600">4 Weeks</p>
+            <h4 class="text-lg font-bold text-slate-900">Industrial Trainee</h4>
+            <p class="text-xs font-medium text-slate-500 mb-2">Audaz Engineers &amp; S.K. Plastics Industry, Nagpur</p>
+            <p class="text-sm text-slate-700">Gained hands-on exposure to industrial manufacturing workflows, heavy equipment operation, and production-floor automation systems.</p>
+          </div>
+
+          <div class="relative">
+            <span class="w-3.5 h-3.5 rounded-full bg-indigo-500 absolute -left-[32px] top-1.5 ring-4 ring-white shadow-sm"></span>
+            <p class="text-xs font-bold text-indigo-600">8 Weeks Each</p>
+            <h4 class="text-lg font-bold text-slate-900">AICTE Virtual Internships – EduSkills</h4>
+            <p class="text-xs font-medium text-slate-500 mb-2">Data Science, Python Full Stack &amp; AI/ML</p>
+            <p class="text-sm text-slate-700">Built backend REST APIs (Flask/Django), performed data analysis (Pandas, NumPy), and implemented classification &amp; clustering models (Scikit-learn, TensorFlow).</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div>
+        <h2 class="text-xs font-bold uppercase tracking-widest text-indigo-600 mb-2">Academics</h2>
+        <h3 class="text-2xl font-bold text-slate-900 mb-6">Education</h3>
+
+        <div class="space-y-4">
+          <div class="p-5 rounded-2xl bg-white border border-sky-200 shadow-sm">
+            <div class="flex justify-between items-start gap-2">
+              <h4 class="font-bold text-slate-900">B.Tech in Industrial IoT</h4>
+              <span class="px-2.5 py-0.5 rounded-full bg-sky-100 text-sky-700 text-xs font-bold">Present</span>
+            </div>
+            <p class="text-sm text-slate-600 mt-1">St. Vincent Pallotti College of Engineering &amp; Technology, Nagpur</p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm">
+            <div class="flex justify-between items-start gap-2">
+              <h4 class="font-bold text-slate-900">Diploma in Electronics &amp; Telecommunication Engg.</h4>
+              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-xs font-bold">2022</span>
+            </div>
+            <p class="text-sm text-slate-600 mt-1">Maharashtra State Board of Technical Education (MSBTE)</p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm">
+            <div class="flex justify-between items-start gap-2">
+              <h4 class="font-bold text-slate-900">Secondary School Certificate (SSC)</h4>
+              <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-xs font-bold">2019</span>
+            </div>
+            <p class="text-sm text-slate-600 mt-1">Somalwar High School, Nagpur</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements, Classical Music & NCC Section -->
+  <section id="achievements" class="py-16 px-4 sm:px-6 bg-white border-t border-sky-100">
+    <div class="max-w-6xl mx-auto">
+      <div class="mb-10">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-emerald-600 mb-2">Beyond Engineering</h2>
+        <h3 class="text-2xl sm:text-3xl font-bold text-slate-900">Achievements, NCC &amp; Classical Music</h3>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- NCC -->
+        <div class="p-5 rounded-2xl bg-emerald-50 border border-emerald-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500 text-white flex items-center justify-center mb-3 shadow-sm">
+            <i class="fa-solid fa-shield-halved text-lg"></i>
+          </div>
+          <h4 class="font-bold text-slate-900 mb-1">NCC Air Wing</h4>
+          <p class="text-sm text-slate-700">
+            <strong>NCC 'B' Certificate</strong> (Senior Division) completed. Completing <strong>NCC 'C' Certificate in February</strong>.
+          </p>
+        </div>
+
+        <!-- Classical Music -->
+        <div class="p-5 rounded-2xl bg-sky-50 border border-sky-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-sky-500 text-white flex items-center justify-center mb-3 shadow-sm">
+            <i class="fa-solid fa-music text-lg"></i>
+          </div>
+          <h4 class="font-bold text-slate-900 mb-1">Classical Music (Vocals)</h4>
+          <p class="text-sm text-slate-700">
+            <strong>Upantya Visharad</strong> completed with merit distinction. Completing <strong>Visharad in April</strong>.
+          </p>
+        </div>
+
+        <!-- Best Project -->
+        <div class="p-5 rounded-2xl bg-amber-50 border border-amber-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-amber-500 text-white flex items-center justify-center mb-3 shadow-sm">
+            <i class="fa-solid fa-trophy text-lg"></i>
+          </div>
+          <h4 class="font-bold text-slate-900 mb-1">Best Project Award</h4>
+          <p class="text-sm text-slate-700">
+            Best Project of the Institute – Government Polytechnic Nagpur.
+          </p>
+        </div>
+
+        <!-- Certifications -->
+        <div class="p-5 rounded-2xl bg-indigo-50 border border-indigo-200 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-indigo-500 text-white flex items-center justify-center mb-3 shadow-sm">
+            <i class="fa-solid fa-certificate text-lg"></i>
+          </div>
+          <h4 class="font-bold text-slate-900 mb-1">Events &amp; Distinctions</h4>
+          <p class="text-sm text-slate-700">
+            Certified Technical Event Participant (ATL &amp; VNIT Nagpur) &amp; Merit Distinction in MS-CIT.
+          </p>
+        </div>
+      </div>
+
+      <!-- Interests -->
+      <div class="mt-8 p-5 rounded-2xl bg-gradient-to-r from-sky-50 via-white to-amber-50 border border-sky-200 flex flex-wrap items-center gap-3 shadow-sm">
+        <span class="text-xs font-bold uppercase tracking-wider text-slate-600 mr-2">Interests:</span>
+        <span class="px-3 py-1.5 rounded-full bg-white border border-sky-200 text-xs font-medium text-slate-700 shadow-sm"><i class="fa-solid fa-screwdriver-wrench mr-1.5 text-sky-500"></i>Electronics Prototyping</span>
+        <span class="px-3 py-1.5 rounded-full bg-white border border-rose-200 text-xs font-medium text-slate-700 shadow-sm"><i class="fa-solid fa-microphone mr-1.5 text-rose-500"></i>Classical Music (Vocals)</span>
+        <span class="px-3 py-1.5 rounded-full bg-white border border-amber-200 text-xs font-medium text-slate-700 shadow-sm"><i class="fa-solid fa-book mr-1.5 text-amber-500"></i>Book Reading &amp; Review Writing</span>
+        <span class="px-3 py-1.5 rounded-full bg-white border border-emerald-200 text-xs font-medium text-slate-700 shadow-sm"><i class="fa-solid fa-volleyball mr-1.5 text-emerald-500"></i>Volleyball &amp; Outdoor Sports</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-16 px-4 sm:px-6 bg-gradient-to-br from-sky-500 via-blue-600 to-indigo-600 text-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-xs font-bold uppercase tracking-widest text-sky-100 mb-2">Contact</h2>
+      <h3 class="text-3xl font-extrabold text-white mb-4">Let's Build Something Reliable</h3>
+      <p class="text-sky-100 mb-8 max-w-xl mx-auto">
+        Looking for an Embedded Systems or Industrial IoT Engineer in Nagpur or remote? Reach out directly via email or phone.
+      </p>
+
+      <div class="flex flex-wrap justify-center gap-4">
+        <button onclick="copyText('kaleyaamod@gmail.com', 'Email copied!')" class="px-6 py-3 rounded-xl bg-white hover:bg-sky-50 text-sky-700 font-bold shadow-lg transition flex items-center gap-2">
+          <i class="fa-solid fa-envelope"></i> kaleyaamod@gmail.com
+        </button>
+        <button onclick="copyText('+91 9022047413', 'Phone number copied!')" class="px-6 py-3 rounded-xl bg-sky-700/60 hover:bg-sky-700 border border-white/30 text-white font-bold shadow-lg transition flex items-center gap-2">
+          <i class="fa-solid fa-phone"></i> +91 9022047413
+        </button>
+      </div>
+
+      <div class="flex justify-center gap-6 mt-8 text-sm text-sky-100 font-medium">
+        <a href="https://github.com/kaleyaamod-tech" target="_blank" rel="noopener" class="hover:text-white transition flex items-center gap-2">
+          <i class="fa-brands fa-github"></i> github.com/kaleyaamod-tech
+        </a>
+        <a href="https://linkedin.com/in/aamod-kaley-209532326" target="_blank" rel="noopener" class="hover:text-white transition flex items-center gap-2">
+          <i class="fa-brands fa-linkedin"></i> linkedin.com/in/aamod-kaley-209532326
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 px-4 py-2.5 rounded-xl bg-emerald-600 text-white text-sm font-medium shadow-xl opacity-0 pointer-events-none transition-opacity duration-300 z-50">
+    Copied!
+  </div>
+
+  <!-- Footer -->
+  <footer class="py-6 px-4 text-center text-xs font-medium text-slate-600 bg-white border-t border-sky-100">
+    © 2026 Aamod Jayant Kaley • Embedded Systems &amp; Industrial IoT Engineer • Nagpur, Maharashtra
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Copy helper using execCommand for iframe compatibility
+    function copyText(text, message) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(message);
+      } catch (e) {
+        showToast(text);
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('opacity-0');
+      setTimeout(() => toast.classList.add('opacity-0'), 2200);
+    }
+  </script>
+</body>
+</html>
